@@ -53,7 +53,7 @@ Some of the key concepts I practiced and strengthened:
 
 - **DOM Manipulation:** Dynamically creating, updating, and removing elements based on user interactions.
 - **Event Handling:** Working with click events and event listeners to build interactive functionality.
-- **Array Methods:** Using methods such as `map()`, `filter()`, `find()`, and `some()` to manipulate and manage product data.
+- **Array Methods:** Using methods such as `findIndexof()`, `filter()`, and `some()` to manipulate and manage product data.
 - **State Management:** Keeping track of cart items, quantities, and favourite products across different interactions.
 - **Local Storage:** Persisting application data using `localStorage`, `JSON.stringify()`, and `JSON.parse()`.
 - **Conditional Rendering:** Displaying different UI states depending on the availability of products and user interactions.
